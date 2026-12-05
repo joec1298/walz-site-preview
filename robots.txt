@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://joec1298.github.io/walz-site-preview/sitemap.xml
